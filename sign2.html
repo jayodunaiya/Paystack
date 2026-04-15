@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Paystack</title>
+</head>
+<body class="bg-[#102a43] p-9">
+
+    <div class=" flex flex-col justify-center items-center">
+
+        <img class="p-4" src="https://dashboard.paystack.com/083e06944f90860d3454.svg" alt="">
+
+        <!-- form -->
+         <div class="rounded-[3px] p-4 w-100 h-253 bg-white  flex flex-col justify-center items-center">
+            <p>CREATE YOUR ACCOUNT</p>
+            <div>
+                <p>country <span class="text-blue-700 ">Other countries</span></p>
+            </div>
+
+            <!-- <label class=" block text-black opacity-80 font-semibold text-sm mb-1">Country</label> -->
+        <select class="w-85 h-10 border rounded-[4px] border border-gray-300 rounded-md  focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <option>Nigeria</option>
+      <option>Côte d'Ivoire</option>
+      <option>Ghana</option>
+      <option>Kenya</option>
+      <option>South Africa</option> </select>
+
+      <div>
+        <p class="text-black text-[15px] text-gray-500 p-2">Business Name</p>
+        <input class="w-85 h-9 border rounded-[4px] border-gray-300" type="text">
+
+        <p class="text-black text-[15px] text-gray-500 p-2">First Name</p>
+        <input class="w-85 h-9 border rounded-[4px] border-gray-300" type="text">
+
+        <p class="text-black text-[15px] text-gray-500 p-2">Last name</p>
+        <input class="w-85 h-9 border rounded-[4px] border-gray-300" type="text">
+
+        <p class="text-black text-[15px] text-gray-500 p-2">Email address</p>
+        <input class="w-85 h-9 border rounded-[4px] border-gray-300" type="text">
+
+        <div flex text-gray-500>
+        <label class=" block text-black text-gray-500 p-2 opacity-80 font-semibold text-sm mb-1">Phone number</label>
+        <select class="w-20 h-9 border rounded-[4px] border border-gray-300 rounded-md  focus:outline-none focus:ring-2 focus:ring-blue-500">
+      <option>+234</option>
+      <option>Côte d'Ivoire</option>
+      <option >Ghana</option>
+      <option>Kenya</option>
+      <option>South Africa</option> </select>
+      <input class="w-64 h-9 border rounded-[4px] border-gray-300" type="text">
+        </div>
+
+        <p class="text-black text-[14px] text-gray-500 p-2">Password</p>
+        <input class="w-85 h-9 border rounded-[4px] border-gray-300" type="text">
+
+        <p class="text-[14px] text-gray-800 pt-2">What type of business do you own?</p>
+        <div class="flex">
+        <input type="radio"> <p class="pl-2 text-gray-800 p-2 text-[14px]">Starter business</p>
+        </div>
+
+        <p class="text-[12px] text-gray-500">I am testing my idea with real customers, and preparing to <br> register my company</p>
+
+        <div class="flex">
+        <input type="radio"> <p class="pl-2 text-gray-800 p-2 text-[14px]">Registered Business</p>
+        </div>
+        <p class="text-[12px] text-gray-500">My business has the approval, documentation, and licences <br> required to operate legally</p>
+        
+
+        <p class="text-gray-800 pt-2 text-[14px]">Are you a software dveloper?</p>
+        <div class="flex pt-2 text-gray-800 text-[14px]">
+            <input type="radio">
+            <p>Yes, I am</p>
+            <input class="ml-3" type="radio">
+            <p>No, I'm not</p>
+        </div>
+        
+        <div class="pt-6">
+        <button class="w-85 h-11 bg-[#6cc986] text-white rounded-[5px] cursor-pointer">Create my account</button>
+        </div>
+
+        <p class="text-[12px] text-gray-500 pt-3">By clicking the “Create your account” button, you agree to <br> Paystack's <span class="text-blue-700 cursor-pointer hover:underline">terms of acceptable use and Data Processing <br> Agreement.</span></p>
+
+        <p class="text-[12px] text-gray-500 pt-3">To learn more about how Paystack collects, uses and discloses <br> your personal data please read our <span class="text-blue-700 cursor-pointer">privacy policy.</span></p>
+    </div>
+    </div>
+
+    <p class="text-gray-300 text-[14px] pt-5">Already have an account? <span class="hover:underline">Sign in</span></p>
+</body>
+</html>
